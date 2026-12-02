@@ -1,67 +1,73 @@
 {
-  "updated": "2026-12-01",
-  "note": "Netflix (pel·lícules), HBO Max, Prime Video, Disney+ i Apple TV+: top 10 d'Espanya del 30 nov (StreamRank). Sèries de Netflix: top 3 del 27 nov (no hi havia dades diàries més recents). SkyShowtime, Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2026-12-02",
+  "note": "Netflix, HBO Max, Prime Video, Disney+ i Apple TV+: top 10 d'Espanya de l'1 des (StreamRank; pel·lícules de Netflix: només 9 posicions disponibles). SkyShowtime, Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
-        "label": "Top 3 Netflix Espanya · 27 nov",
+        "label": "Top 10 Netflix Espanya · 1 des",
         "titles": [
-          "Murder in Galicia",
           "Gènesi",
-          "The Law of Beasts"
+          "Toos: The Van der Valk Kidnapping",
+          "Murder in Galicia",
+          "Salish's 12 Games of Christmas",
+          "Always on Call",
+          "The Trials of Karen Read",
+          "The Body",
+          "#Caso",
+          "The Hunting Wives",
+          "ChiaroScuro"
         ]
       },
       "movie": {
-        "label": "Top 10 Netflix Espanya · 30 nov",
+        "label": "Top 9 Netflix Espanya · 1 des",
         "titles": [
           "The Child",
           "The Hunchback: Soul of Paris",
-          "Guarding Stars",
           "The Mosquito Bowl",
+          "Guarding Stars",
+          "The Grinch",
           "Steps",
           "The Christmas Switch",
-          "The Grinch",
-          "The Good Liar",
-          "Heartland",
+          "Snake Eyes: G.I. Joe Origins",
           "Chiara Ferragni: Front Facing"
         ]
       }
     },
     "HBO Max": {
       "tv": {
-        "label": "Top 10 HBO Max Espanya · 30 nov",
+        "label": "Top 10 HBO Max Espanya · 1 des",
         "titles": [
+          "The Gilded Age",
           "Infamy",
           "Rage (Furia)",
-          "The Gilded Age",
           "Expediente Linares",
           "The Good Daughter",
+          "Ravalear: Not for Sale",
           "YAGA",
           "Georgie & Mandy's First Marriage",
-          "Melania Rea",
-          "Silent Night",
-          "Get Jiro"
+          "Gold Rush",
+          "Melania Rea"
         ]
       },
       "movie": {
-        "label": "Top 10 HBO Max Espanya · 30 nov",
+        "label": "Top 10 HBO Max Espanya · 1 des",
         "titles": [
           "The End of Oak Street",
           "Tres de más",
           "Machine Gun Preacher",
           "Father Figures",
           "Zodiac",
-          "San Antonio",
-          "Constantine",
           "The Whale",
           "Everything Everywhere All at Once",
+          "Constantine",
+          "San Antonio",
           "1917"
         ]
       }
     },
     "Prime Video": {
       "tv": {
-        "label": "Top 10 Prime Video Espanya · 30 nov",
+        "label": "Top 10 Prime Video Espanya · 1 des",
         "titles": [
           "Neighbors Forever",
           "The Lord of the Rings: The Rings of Power",
@@ -72,85 +78,85 @@
           "The Terminal List",
           "Final Table",
           "Carrie",
-          "Love in Disguise"
+          "Pa' Quererte"
         ]
       },
       "movie": {
-        "label": "Top 10 Prime Video Espanya · 30 nov",
+        "label": "Top 10 Prime Video Espanya · 1 des",
         "titles": [
           "Clashing Through the Snow",
           "Perfect Liars",
           "The Hunger Games: The Ballad of Songbirds & Snakes",
           "The Hunger Games: Catching Fire",
           "The Mongoose",
-          "Harry Potter and the Philosopher's Stone",
           "Seven Snipers",
           "The Hunger Games: Mockingjay - Part 1",
-          "The Hunger Games: Mockingjay - Part 2",
-          "Drive - The Pretenders"
+          "Harry Potter and the Philosopher's Stone",
+          "Drive - The Pretenders",
+          "Harry Potter and the Chamber of Secrets"
         ]
       }
     },
     "Disney+": {
       "tv": {
-        "label": "Top 10 Disney+ Espanya · 30 nov",
+        "label": "Top 10 Disney+ Espanya · 1 des",
         "titles": [
           "Percy Jackson and the Olympians",
           "The Remarried Empress",
           "Grey's Anatomy",
-          "The Kardashians",
-          "Tokyo Revengers",
+          "The Voice Spain",
           "VisionQuest",
+          "The Kardashians",
           "All's Fair",
+          "Tokyo Revengers",
           "Loki",
-          "R.J. Decker",
           "Trackers"
         ]
       },
       "movie": {
-        "label": "Top 10 Disney+ Espanya · 30 nov",
+        "label": "Top 10 Disney+ Espanya · 1 des",
         "titles": [
           "Avengers: Endgame",
           "The Grinch",
           "Home Alone",
+          "Holiday Ever After: A Disney World Wish Come True",
           "How the Grinch Stole Christmas",
           "Home Alone 2: Lost in New York",
-          "Mickey's Home Alone",
           "Moana",
           "Toy Story 5",
-          "Cuando el Mundo se detiene",
-          "Frozen"
+          "Frozen",
+          "The Fantastic 4: First Steps"
         ]
       }
     },
     "Apple TV+": {
       "tv": {
-        "label": "Top 10 Apple TV Espanya · 30 nov",
+        "label": "Top 10 Apple TV Espanya · 1 des",
         "titles": [
           "Nocturne",
           "12 12 12",
           "Ted Lasso",
           "Slow Horses",
           "Silo",
-          "Brothers",
           "Stick",
+          "Brothers",
           "Dark Matter",
           "Severance",
           "Your Friends & Neighbors"
         ]
       },
       "movie": {
-        "label": "Top 10 Apple TV Espanya · 30 nov",
+        "label": "Top 10 Apple TV Espanya · 1 des",
         "titles": [
           "Way of the Warrior Kid",
           "Mayday",
           "Sunshine",
           "Tenzing",
-          "Matchbox",
           "F1",
-          "Wolfs",
+          "Matchbox",
           "The Family Plan 2",
-          "Snoopy Presents: 12 Days of Snoopy",
+          "Wolfs",
+          "The Gorge",
           "Being Heumann"
         ]
       }
