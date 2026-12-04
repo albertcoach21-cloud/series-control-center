@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03",
-  "note": "Netflix, HBO Max, Prime Video, Disney+ i Apple TV+: top 10 d'Espanya del 2 des (StreamRank). SkyShowtime, Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2026-12-04",
+  "note": "Netflix, HBO Max, Prime Video, Disney+ i Apple TV+: top 10 d'Espanya del 3 des (StreamRank). SkyShowtime, Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
-        "label": "Top 10 Netflix Espanya · 2 des",
+        "label": "Top 10 Netflix Espanya · 3 des",
         "titles": [
           "TRINITY",
           "Toos: The Van der Valk Kidnapping",
@@ -13,30 +13,30 @@
           "Salish's 12 Games of Christmas",
           "Always on Call",
           "The Body",
-          "#Caso",
+          "World War II: Behind Enemy Lines",
           "The Hunting Wives",
-          "The Trials of Karen Read"
+          "#Caso"
         ]
       },
       "movie": {
-        "label": "Top 10 Netflix Espanya · 2 des",
+        "label": "Top 10 Netflix Espanya · 3 des",
         "titles": [
           "The Child",
           "The Hunchback: Soul of Paris",
+          "In a Holidaze",
           "Trolls Band Together",
-          "The Mosquito Bowl",
-          "Guarding Stars",
           "Special Unit - The First Murder",
+          "Guarding Stars",
           "Snake Eyes: G.I. Joe Origins",
+          "The Emigrants",
           "The Grinch",
-          "The Christmas Switch",
-          "The Emigrants"
+          "The Mosquito Bowl"
         ]
       }
     },
     "HBO Max": {
       "tv": {
-        "label": "Top 10 HBO Max Espanya · 2 des",
+        "label": "Top 10 HBO Max Espanya · 3 des",
         "titles": [
           "The Gilded Age",
           "Infamy",
@@ -45,116 +45,116 @@
           "The Good Daughter",
           "YAGA",
           "Georgie & Mandy's First Marriage",
-          "Ravalear: Not for Sale",
-          "Harry Potter: Wizards of Baking",
-          "Melania Rea"
+          "Andrew Tate: Toxic Empire",
+          "Melania Rea",
+          "Harry Potter: Wizards of Baking"
         ]
       },
       "movie": {
-        "label": "Top 10 HBO Max Espanya · 2 des",
+        "label": "Top 10 HBO Max Espanya · 3 des",
         "titles": [
           "The End of Oak Street",
           "Tres de más",
           "Machine Gun Preacher",
+          "Divergent",
           "Zodiac",
           "Father Figures",
-          "Constantine",
-          "San Antonio",
+          "Becoming Warren Buffett",
           "The Whale",
-          "1917",
-          "Everything Everywhere All at Once"
+          "Constantine",
+          "Miss Congeniality"
         ]
       }
     },
     "Prime Video": {
       "tv": {
-        "label": "Top 10 Prime Video Espanya · 2 des",
+        "label": "Top 10 Prime Video Espanya · 3 des",
         "titles": [
           "Neighbors Forever",
           "The Lord of the Rings: The Rings of Power",
           "Blade Runner 2099",
           "Campus Drivers",
-          "Mía es la venganza",
-          "The Terminal List",
-          "Off Campus",
-          "Pa' Quererte",
           "Love Is in the Air",
+          "Mía es la venganza",
+          "Off Campus",
+          "The Terminal List",
+          "Pa' Quererte",
           "Carrie"
         ]
       },
       "movie": {
-        "label": "Top 10 Prime Video Espanya · 2 des",
+        "label": "Top 10 Prime Video Espanya · 3 des",
         "titles": [
+          "The Man with the Bag",
           "Clashing Through the Snow",
           "Perfect Liars",
           "The Hunger Games: The Ballad of Songbirds & Snakes",
           "The Hunger Games: Catching Fire",
-          "The Mongoose",
           "The Hunger Games: Mockingjay - Part 2",
-          "Seven Snipers",
-          "The Hunger Games: Mockingjay - Part 1",
+          "The Mongoose",
           "Harry Potter and the Philosopher's Stone",
-          "Harry Potter and the Chamber of Secrets"
+          "The Hunger Games: Mockingjay - Part 1",
+          "Seven Snipers"
         ]
       }
     },
     "Disney+": {
       "tv": {
-        "label": "Top 10 Disney+ Espanya · 2 des",
+        "label": "Top 10 Disney+ Espanya · 3 des",
         "titles": [
+          "Charmed",
           "Percy Jackson and the Olympians",
-          "9-1-1",
+          "Phony",
           "Grey's Anatomy",
           "The Remarried Empress",
+          "9-1-1",
           "9-1-1: Nashville",
           "VisionQuest",
           "The Kardashians",
-          "The Voice Spain",
-          "All's Fair",
-          "Loki"
+          "All's Fair"
         ]
       },
       "movie": {
-        "label": "Top 10 Disney+ Espanya · 2 des",
+        "label": "Top 10 Disney+ Espanya · 3 des",
         "titles": [
-          "Family Guy The Peter Clause",
+          "Home Alone",
           "Avengers: Endgame",
           "The Grinch",
-          "Home Alone",
-          "Holiday Ever After: A Disney World Wish Come True",
+          "Family Guy The Peter Clause",
           "Home Alone 2: Lost in New York",
+          "Holiday Ever After: A Disney World Wish Come True",
           "How the Grinch Stole Christmas",
-          "Toy Story 5",
-          "Moana",
-          "The Fantastic 4: First Steps"
+          "Mickey's Home Alone",
+          "Minions",
+          "Men in Black"
         ]
       }
     },
     "Apple TV+": {
       "tv": {
-        "label": "Top 10 Apple TV Espanya · 2 des",
+        "label": "Top 10 Apple TV Espanya · 3 des",
         "titles": [
           "Nocturne",
-          "12 12 12",
+          "Stick",
           "Ted Lasso",
+          "Bad Monkey",
+          "12 12 12",
           "Slow Horses",
           "Silo",
-          "Stick",
           "Brothers",
           "Dark Matter",
-          "Severance",
-          "Your Friends & Neighbors"
+          "Severance"
         ]
       },
       "movie": {
-        "label": "Top 10 Apple TV Espanya · 2 des",
+        "label": "Top 10 Apple TV Espanya · 3 des",
         "titles": [
           "Way of the Warrior Kid",
           "Mayday",
           "Sunshine",
           "F1",
-          "Tenzing",
           "Wolfs",
+          "Tenzing",
           "Matchbox",
           "The Gorge",
           "The Family Plan 2",
