@@ -1,79 +1,79 @@
 {
-  "updated": "2026-12-07",
-  "note": "Netflix, HBO Max, Prime Video, Disney+ i Apple TV+: top 10 d'Espanya del 6 des (StreamRank). SkyShowtime, Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2026-12-08",
+  "note": "Netflix, HBO Max, Prime Video, Disney+ i Apple TV+: top 10 d'Espanya del 7 des (StreamRank). SkyShowtime, Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
-        "label": "Top 10 Netflix Espanya · 6 des",
+        "label": "Top 10 Netflix Espanya · 7 des",
         "titles": [
           "TRINITY",
           "Pride and Prejudice",
           "Gènesi",
           "Murder in Galicia",
           "Toos: The Van der Valk Kidnapping",
-          "Salish's 12 Games of Christmas",
           "The December Breeze",
-          "World War II: Behind Enemy Lines",
           "The Body",
+          "Salish's 12 Games of Christmas",
+          "World War II: Behind Enemy Lines",
           "The Hunting Wives"
         ]
       },
       "movie": {
-        "label": "Top 10 Netflix Espanya · 6 des",
+        "label": "Top 10 Netflix Espanya · 7 des",
         "titles": [
           "In a Holidaze",
           "The Child",
-          "Who Killed the Banker's Widow?",
           "The Hunchback: Soul of Paris",
+          "Who Killed the Banker's Widow?",
           "Guarding Stars",
           "The Grinch",
-          "Trolls Band Together",
           "The Emigrants",
-          "Steps",
-          "Special Unit - The First Murder"
+          "The Christmas Switch",
+          "Trolls Band Together",
+          "Steps"
         ]
       }
     },
     "HBO Max": {
       "tv": {
-        "label": "Top 10 HBO Max Espanya · 6 des",
+        "label": "Top 10 HBO Max Espanya · 7 des",
         "titles": [
           "Infamy",
-          "The Gilded Age",
           "Expediente Linares",
+          "The Gilded Age",
           "Rage (Furia)",
           "The Good Daughter",
           "Silent Night",
-          "The Wonderfully Weird World of Gumball",
           "YAGA",
+          "Melania Rea",
           "Georgie & Mandy's First Marriage",
-          "Melania Rea"
+          "The Wonderfully Weird World of Gumball"
         ]
       },
       "movie": {
-        "label": "Top 10 HBO Max Espanya · 6 des",
+        "label": "Top 10 HBO Max Espanya · 7 des",
         "titles": [
           "The End of Oak Street",
           "Divergent",
+          "Insurgent",
           "Mother Mary",
           "Tres de más",
-          "Insurgent",
-          "Master Gardener",
+          "Harry Potter and the Philosopher's Stone",
           "Dune",
           "Allegiant",
-          "Dune: Part Two",
-          "Machine Gun Preacher"
+          "Master Gardener",
+          "Dune: Part Two"
         ]
       }
     },
     "Prime Video": {
       "tv": {
-        "label": "Top 10 Prime Video Espanya · 6 des",
+        "label": "Top 10 Prime Video Espanya · 7 des",
         "titles": [
           "Neighbors Forever",
+          "A perfect plan",
           "The Lord of the Rings: The Rings of Power",
           "Blade Runner 2099",
-          "A perfect plan",
           "Campus Drivers",
           "Love Is in the Air",
           "Off Campus",
@@ -83,39 +83,39 @@
         ]
       },
       "movie": {
-        "label": "Top 10 Prime Video Espanya · 6 des",
+        "label": "Top 10 Prime Video Espanya · 7 des",
         "titles": [
           "The Man with the Bag",
           "Clashing Through the Snow",
           "Black Box",
+          "Harry Potter and the Goblet of Fire",
+          "Harry Potter and the Philosopher's Stone",
           "Perfect Liars",
           "The Hunger Games: The Ballad of Songbirds & Snakes",
-          "Harry Potter and the Philosopher's Stone",
-          "The Grinch",
-          "Harry Potter and the Goblet of Fire",
           "The Hunger Games: Catching Fire",
-          "Seven Snipers"
+          "The Grinch",
+          "The Mongoose"
         ]
       }
     },
     "Disney+": {
       "tv": {
-        "label": "Top 10 Disney+ Espanya · 6 des",
+        "label": "Top 10 Disney+ Espanya · 7 des",
         "titles": [
-          "Percy Jackson and the Olympians",
           "Caldas: El último barco",
+          "Percy Jackson and the Olympians",
           "Grey's Anatomy",
+          "Charmed",
+          "The Voice Spain",
           "Tokyo Revengers",
           "The Kardashians",
-          "Charmed",
-          "All's Fair",
-          "The Remarried Empress",
           "VisionQuest",
-          "R.J. Decker"
+          "The Remarried Empress",
+          "All's Fair"
         ]
       },
       "movie": {
-        "label": "Top 10 Disney+ Espanya · 6 des",
+        "label": "Top 10 Disney+ Espanya · 7 des",
         "titles": [
           "The Dog Stars",
           "Home Alone",
@@ -124,20 +124,20 @@
           "The Grinch",
           "Minions",
           "Despicable Me",
-          "Despicable Me 3",
           "How the Grinch Stole Christmas",
-          "Diary of a Wimpy Kid Christmas: The Getaway"
+          "Toy Story 5",
+          "Thunderbolts*"
         ]
       }
     },
     "Apple TV+": {
       "tv": {
-        "label": "Top 10 Apple TV Espanya · 6 des",
+        "label": "Top 10 Apple TV Espanya · 7 des",
         "titles": [
           "Nocturne",
           "12 12 12",
-          "Ted Lasso",
           "Bad Monkey",
+          "Ted Lasso",
           "Slow Horses",
           "Silo",
           "Stick",
@@ -147,17 +147,17 @@
         ]
       },
       "movie": {
-        "label": "Top 10 Apple TV Espanya · 6 des",
+        "label": "Top 10 Apple TV Espanya · 7 des",
         "titles": [
           "Way of the Warrior Kid",
           "Mayday",
           "Wolfs",
           "Sunshine",
           "F1",
-          "Tenzing",
           "The Family Plan 2",
-          "The Gorge",
+          "Tenzing",
           "Matchbox the Movie",
+          "The Gorge",
           "Snoopy Presents: 12 Days of Snoopy"
         ]
       }
