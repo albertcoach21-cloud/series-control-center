@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10",
-  "note": "Netflix, HBO Max, Prime Video, Disney+ i Apple TV+: rànquing d'Espanya del 9 des (StreamRank); on només hi havia el top 3 es mostra el top 3. SkyShowtime, Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2026-12-11",
+  "note": "Pel·lícules d'HBO Max: top 10 d'Espanya del 10 des (StreamRank). Netflix (nº1 del 10 des confirmat a FlixPatrol), sèries d'HBO Max, Prime Video, Disney+ i Apple TV+: rànquing d'Espanya del 9 des (StreamRank). SkyShowtime, Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
@@ -43,11 +43,18 @@
         ]
       },
       "movie": {
-        "label": "Top 3 HBO Max Espanya · 9 des",
+        "label": "Top 10 HBO Max Espanya · 10 des",
         "titles": [
+          "Dune",
           "The End of Oak Street",
-          "Divergent",
-          "Dune: Part Two"
+          "The Drama",
+          "Dune: Part Two",
+          "Harry Potter and the Philosopher's Stone",
+          "The Lord of the Rings: The Fellowship of the Ring",
+          "Perfect Days",
+          "The Substance",
+          "Mother Mary",
+          "The Princess Bride"
         ]
       }
     },
