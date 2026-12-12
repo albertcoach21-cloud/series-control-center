@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "note": "Pel·lícules d'HBO Max: top 10 d'Espanya del 10 des (StreamRank). Netflix (nº1 del 10 des confirmat a FlixPatrol), sèries d'HBO Max, Prime Video, Disney+ i Apple TV+: rànquing d'Espanya del 9 des (StreamRank). SkyShowtime, Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2026-12-12",
+  "note": "HBO Max: top 10 d'Espanya de l'11 des (StreamRank). Disney+: top 10 d'Espanya de l'11 des (FlixPatrol). Netflix, Prime Video i Apple TV+: rànquing d'Espanya del 9 des (sense dades més recents verificables). SkyShowtime, Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
@@ -35,26 +35,33 @@
     },
     "HBO Max": {
       "tv": {
-        "label": "Top 3 HBO Max Espanya · 9 des",
+        "label": "Top 10 HBO Max Espanya · 11 des",
         "titles": [
           "The Gilded Age",
           "Infamy",
-          "Expediente Linares"
+          "Expediente Linares",
+          "Georgie & Mandy's First Marriage",
+          "Strike",
+          "Rage (Furia)",
+          "The Good Daughter",
+          "Harry Potter: Wizards of Baking",
+          "YAGA",
+          "Silent Night"
         ]
       },
       "movie": {
-        "label": "Top 10 HBO Max Espanya · 10 des",
+        "label": "Top 10 HBO Max Espanya · 11 des",
         "titles": [
-          "Dune",
           "The End of Oak Street",
-          "The Drama",
+          "Dune",
+          "Divergent",
           "Dune: Part Two",
-          "Harry Potter and the Philosopher's Stone",
-          "The Lord of the Rings: The Fellowship of the Ring",
-          "Perfect Days",
-          "The Substance",
+          "Insurgent",
           "Mother Mary",
-          "The Princess Bride"
+          "Allegiant",
+          "Tres de más",
+          "Bridge to Terabithia",
+          "The NeverEnding Story"
         ]
       }
     },
@@ -85,26 +92,33 @@
     },
     "Disney+": {
       "tv": {
-        "label": "Top 3 Disney+ Espanya · 9 des",
+        "label": "Top 10 Disney+ Espanya · 11 des",
         "titles": [
+          "Only Murders in the Building",
           "Caldas: El último barco",
+          "Tracker",
           "Percy Jackson and the Olympians",
-          "Física o química: La nueva generación"
+          "Física o química: La nueva generación",
+          "Grey's Anatomy",
+          "Dragon Ball Super: Beerus",
+          "Merry Berry Love",
+          "Charmed",
+          "VisionQuest"
         ]
       },
       "movie": {
-        "label": "Top 10 Disney+ Espanya · 9 des",
+        "label": "Top 10 Disney+ Espanya · 11 des",
         "titles": [
-          "The Dog Stars",
           "Home Alone",
-          "Home Alone 2: Lost in New York",
+          "The Dog Stars",
           "Avengers: Endgame",
+          "Home Alone 2: Lost in New York",
           "The Grinch",
-          "Minions",
-          "Despicable Me",
-          "How the Grinch Stole Christmas",
-          "Despicable Me 3",
-          "Thunderbolts*"
+          "Avengers: Infinity War",
+          "Thunderbolts*",
+          "The Fantastic 4: First Steps",
+          "The Avengers",
+          "Minions"
         ]
       }
     },
