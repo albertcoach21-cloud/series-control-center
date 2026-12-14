@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "note": "Netflix, HBO Max, Disney+, Prime Video i Apple TV+: top 10 d'Espanya del 12 des (FlixPatrol). SkyShowtime, Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2026-12-14",
+  "note": "Netflix, HBO Max, Disney+, Prime Video i Apple TV+: top 10 d'Espanya del 12 des (FlixPatrol); els nº1 del 13 des coincideixen. SkyShowtime: nº1 a Espanya del 13 des. Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
@@ -174,12 +174,16 @@
     },
     "SkyShowtime": {
       "tv": {
-        "label": "",
-        "titles": []
+        "label": "Nº1 a Espanya · 13 des",
+        "titles": [
+          "Tulsa King"
+        ]
       },
       "movie": {
-        "label": "",
-        "titles": []
+        "label": "Nº1 a Espanya · 13 des",
+        "titles": [
+          "Michael"
+        ]
       }
     },
     "Filmin": {
