@@ -1,106 +1,106 @@
 {
-  "updated": "2026-12-18",
-  "note": "Netflix, HBO Max, Prime Video, Disney+ i Apple TV+: top 10 d'Espanya del 17 des (FlixPatrol). SkyShowtime: top 10 d'Espanya del 16 des. Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2026-12-19",
+  "note": "Netflix, HBO Max, Prime Video, Disney+ i Apple TV+: top 10 d'Espanya del 18 des (FlixPatrol). SkyShowtime: top 10 d'Espanya del 16 des. Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
-        "label": "Top 10 Netflix Espanya · 17 des",
+        "label": "Top 10 Netflix Espanya · 18 des",
         "titles": [
           "The Murder of JonBenét Ramsey",
           "Grifters",
+          "Hide and See!",
           "Trinity",
           "Pride and Prejudice",
-          "Murder in Galicia",
+          "The Cage",
           "The Embassy",
+          "Murder in Galicia",
           "Welcome to El Bulli",
-          "The December Breeze",
-          "The Riot",
-          "The Cage"
+          "The December Breeze"
         ]
       },
       "movie": {
-        "label": "Top 10 Netflix Espanya · 17 des",
+        "label": "Top 10 Netflix Espanya · 18 des",
         "titles": [
           "Proxies",
-          "Bad Day",
+          "Mission: Impossible - The Final Reckoning",
           "Give Me Some Sugah",
-          "Permafrost",
+          "Bad Day",
           "A Deadly Affair: The Pamela Smart Story",
-          "Devil in a Blue Dress",
+          "Permafrost",
           "The Grinch",
-          "The Champs",
+          "Devil in a Blue Dress",
           "The Shack",
-          "The Lost City"
+          "Another Disaster Holiday"
         ]
       }
     },
     "HBO Max": {
       "tv": {
-        "label": "Top 10 HBO Max Espanya · 17 des",
+        "label": "Top 10 HBO Max Espanya · 18 des",
         "titles": [
           "The Gilded Age",
           "Infamy",
           "Strike",
-          "Rage (Furia)",
           "Georgie & Mandy's First Marriage",
+          "Rage (Furia)",
           "Silent Night",
+          "Dune: Prophecy",
           "Harry Potter: Wizards of Baking",
           "Expediente Linares",
-          "Dune: Prophecy",
           "The Good Daughter"
         ]
       },
       "movie": {
-        "label": "Top 10 HBO Max Espanya · 17 des",
+        "label": "Top 10 HBO Max Espanya · 18 des",
         "titles": [
           "Practical Magic 2",
           "Dune: Part Two",
           "Dune",
-          "Hot Milk",
           "The Hunger Games",
+          "The Hunger Games: Catching Fire",
           "Practical Magic",
           "Divergent",
+          "Hot Milk",
           "The End of Oak Street",
-          "Insurgent",
-          "The Divergent Series: Allegiant"
+          "The Hunger Games: Mockingjay - Part 1"
         ]
       }
     },
     "Prime Video": {
       "tv": {
-        "label": "Top 10 Prime Video Espanya · 17 des",
+        "label": "Top 10 Prime Video Espanya · 18 des",
         "titles": [
           "Vizinhos para Sempre",
-          "A Team Called Spain: World Champions 2026",
           "Maxton Hall - The World Between Us",
+          "A Team Called Spain: World Champions 2026",
           "A perfect plan",
           "The Lord of the Rings: The Rings of Power",
-          "Blade Runner 2099",
+          "Beast Games",
           "Love Is In The Air",
+          "Blade Runner 2099",
           "Campus Drivers",
-          "Off Campus",
-          "Mía es la venganza"
+          "Off Campus"
         ]
       },
       "movie": {
-        "label": "Top 10 Prime Video Espanya · 17 des",
+        "label": "Top 10 Prime Video Espanya · 18 des",
         "titles": [
           "Scorpion",
           "The Man with the Bag",
-          "Black Box",
           "Clashing Through the Snow",
-          "Kissing Is the Easy Part",
+          "Black Box",
           "Fight or Flight",
-          "Harry Potter and the Philosopher's Stone",
-          "Harry Potter and the Chamber of Secrets",
           "Dune: Part Two",
-          "Dune"
+          "Dune",
+          "Harry Potter and the Philosopher's Stone",
+          "Lacy's Christmas Do-Over",
+          "Kissing Is the Easy Part"
         ]
       }
     },
     "Disney+": {
       "tv": {
-        "label": "Top 10 Disney+ Espanya · 17 des",
+        "label": "Top 10 Disney+ Espanya · 18 des",
         "titles": [
           "Only Murders in the Building",
           "Percy Jackson and the Olympians",
@@ -115,7 +115,7 @@
         ]
       },
       "movie": {
-        "label": "Top 10 Disney+ Espanya · 17 des",
+        "label": "Top 10 Disney+ Espanya · 18 des",
         "titles": [
           "Avengers: Endgame",
           "Home Alone",
@@ -132,12 +132,12 @@
     },
     "Apple TV+": {
       "tv": {
-        "label": "Top 10 Apple TV Espanya · 17 des",
+        "label": "Top 10 Apple TV Espanya · 18 des",
         "titles": [
           "Nocturne",
           "Stick",
-          "Bad Monkey",
           "Ted Lasso",
+          "Bad Monkey",
           "12 12 12",
           "Slow Horses",
           "Silo",
@@ -147,18 +147,18 @@
         ]
       },
       "movie": {
-        "label": "Top 10 Apple TV Espanya · 17 des",
+        "label": "Top 10 Apple TV Espanya · 18 des",
         "titles": [
           "Way of the Warrior Kid",
           "Mayday",
           "F1",
           "Sunshine",
-          "Matchbox the Movie",
           "The Gorge",
+          "Outcome",
+          "Matchbox the Movie",
           "Tenzing",
-          "The Family Plan 2",
           "Wolfs",
-          "Snoopy Presents: 12 Days of Snoopy"
+          "The Family Plan 2"
         ]
       }
     },
