@@ -82,18 +82,24 @@ function loadTop() {
   return topData;
 }
 
-const resCache = store.get('scc-res', {});
+const resCache = store.get('scc-res2', {});
+const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 async function resolveTitle(type, title) {
-  const clean = title.replace(/:\s*(Season|Temporada|Part|Parte|Limited Series|Miniserie).*$/i, '').trim();
+  // Només es treuen sufixos de temporada; "Part Two" forma part del títol (p. ex. "Dune: Part Two").
+  const clean = title.replace(/:\s*(Season|Temporada|Limited Series|Miniserie)\b.*$/i, '').trim();
   const k = type + '|' + clean.toLowerCase();
   if (resCache[k]) return resCache[k];
   const d = await tmdb('/search/' + type, {query: clean, region: REGION, include_adult: 'false'});
-  const r = (d.results || [])[0];
+  const results = d.results || [];
+  // Prioritza la coincidència exacta del títol (original o traduït) abans que el resultat més popular,
+  // perquè "Dune" no acabi sent "Dune: Part Three" ni "The Hunger Games" una seqüela nova.
+  const want = norm(clean);
+  const r = results.find(x => [x.title, x.original_title, x.name, x.original_name].some(t => norm(t) === want)) || results[0];
   if (!r) return null;
   const slim = {id: r.id, name: r.name, title: r.title, poster_path: r.poster_path, popularity: r.popularity,
     first_air_date: r.first_air_date, release_date: r.release_date, genre_ids: r.genre_ids};
   resCache[k] = slim;
-  store.set('scc-res', resCache);
+  store.set('scc-res2', resCache);
   return slim;
 }
 
