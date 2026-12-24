@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "note": "Netflix, HBO Max, Prime Video, Disney+ i Apple TV+: top 10 d'Espanya del 22 des (FlixPatrol). SkyShowtime: dades del 20 des (no s'han pogut verificar les del 22). Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2026-12-24",
+  "note": "HBO Max i Prime Video: top 10 d'Espanya del 23 des (FlixPatrol). Netflix, Disney+ i Apple TV+: top 10 d'Espanya del 22 des (FlixPatrol; del 23 només s'ha vist el nº1, que coincideix en bona part). SkyShowtime: dades del 20 des. Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
@@ -36,22 +36,22 @@
     },
     "HBO Max": {
       "tv": {
-        "label": "Top 10 HBO Max Espanya · 22 des",
+        "label": "Top 10 HBO Max Espanya · 23 des",
         "titles": [
           "The Gilded Age",
           "Infamy",
+          "South Park",
           "Strike",
           "Georgie & Mandy's First Marriage",
-          "Gold Rush",
-          "Silent Night",
+          "Harry Potter: Wizards of Baking",
           "Dune: Prophecy",
-          "Rage (Furia)",
-          "Expediente Linares",
-          "Harry Potter: Wizards of Baking"
+          "Silent Night",
+          "Gold Rush",
+          "Rage (Furia)"
         ]
       },
       "movie": {
-        "label": "Top 10 HBO Max Espanya · 22 des",
+        "label": "Top 10 HBO Max Espanya · 23 des",
         "titles": [
           "Dune: Part Two",
           "Practical Magic 2",
@@ -62,39 +62,39 @@
           "The Hunger Games: Mockingjay - Part 2",
           "Divergent",
           "Practical Magic",
-          "The End of Oak Street"
+          "Insurgent"
         ]
       }
     },
     "Prime Video": {
       "tv": {
-        "label": "Top 10 Prime Video Espanya · 22 des",
+        "label": "Top 10 Prime Video Espanya · 23 des",
         "titles": [
-          "LOL: Last One Laughing Spain",
           "Vizinhos para Sempre",
-          "Maxton Hall - The World Between Us",
+          "LOL: Last One Laughing Spain",
           "A perfect plan",
+          "Maxton Hall - The World Between Us",
           "A Team Called Spain: World Champions 2026",
           "The Lord of the Rings: The Rings of Power",
-          "Beast Games",
-          "Blade Runner 2099",
           "Love Is In The Air",
+          "Blade Runner 2099",
+          "Beast Games",
           "Campus Drivers"
         ]
       },
       "movie": {
-        "label": "Top 10 Prime Video Espanya · 22 des",
+        "label": "Top 10 Prime Video Espanya · 23 des",
         "titles": [
-          "The Man with the Bag",
+          "The Fix",
           "The Get Out",
           "Wrath of Man",
-          "Scorpion",
+          "The Man with the Bag",
           "Dune: Part Two",
-          "Clashing Through the Snow",
+          "Scorpion",
           "Dune",
-          "Lacy's Christmas Do-Over",
-          "Black Box",
-          "Harry Potter and the Philosopher's Stone"
+          "Harry Potter and the Philosopher's Stone",
+          "Clashing Through the Snow",
+          "Black Box"
         ]
       }
     },
