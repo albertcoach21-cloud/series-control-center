@@ -1,164 +1,162 @@
 {
-  "updated": "2026-12-24",
-  "note": "HBO Max i Prime Video: top 10 d'Espanya del 23 des (FlixPatrol). Netflix, Disney+ i Apple TV+: top 10 d'Espanya del 22 des (FlixPatrol; del 23 només s'ha vist el nº1, que coincideix en bona part). SkyShowtime: dades del 20 des. Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2026-12-25",
+  "note": "Netflix, HBO Max, Prime Video, Disney+ i Apple TV+: top 10 d'Espanya del 24 des (FlixPatrol; Disney+ pel·lícules només fins al nº8 perquè la llista tenia un títol repetit). SkyShowtime: dades del 20 des. Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
-        "label": "Top 10 Netflix Espanya · 22 des",
+        "label": "Top 10 Netflix Espanya · 24 des",
         "titles": [
-          "The Murder of JonBenét Ramsey",
-          "Beyond Society",
-          "Hide and See!",
           "Between Lands",
+          "The Murder of JonBenét Ramsey",
+          "Hide and See!",
+          "Beyond Society",
           "The Cage",
           "Lawmen: Bass Reeves",
           "Grifters",
-          "Trinity",
           "The Embassy",
-          "Murder in Galicia"
+          "Murder in Galicia",
+          "Trinity"
         ]
       },
       "movie": {
-        "label": "Top 10 Netflix Espanya · 22 des",
+        "label": "Top 10 Netflix Espanya · 24 des",
         "titles": [
+          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "Proxies",
           "Give Me Some Sugah",
-          "Mission: Impossible - The Final Reckoning",
-          "One Battle After Another",
-          "Ray Gunn",
-          "Bad Day",
           "The Grinch",
-          "Crappy Birthday to You",
-          "A Deadly Affair: The Pamela Smart Story",
-          "Permafrost"
+          "Ray Gunn",
+          "Mission: Impossible - The Final Reckoning",
+          "Bad Day",
+          "One Battle After Another",
+          "The Replacement Killers",
+          "March of the Jaguars"
         ]
       }
     },
     "HBO Max": {
       "tv": {
-        "label": "Top 10 HBO Max Espanya · 23 des",
+        "label": "Top 10 HBO Max Espanya · 24 des",
         "titles": [
           "The Gilded Age",
           "Infamy",
           "South Park",
           "Strike",
-          "Georgie & Mandy's First Marriage",
           "Harry Potter: Wizards of Baking",
-          "Dune: Prophecy",
           "Silent Night",
-          "Gold Rush",
-          "Rage (Furia)"
+          "Georgie & Mandy's First Marriage",
+          "Dune: Prophecy",
+          "Rage (Furia)",
+          "Gold Rush"
         ]
       },
       "movie": {
-        "label": "Top 10 HBO Max Espanya · 23 des",
+        "label": "Top 10 HBO Max Espanya · 24 des",
         "titles": [
           "Dune: Part Two",
           "Practical Magic 2",
-          "Dune",
           "The Hunger Games",
+          "Dune",
           "The Hunger Games: Catching Fire",
           "The Hunger Games: Mockingjay - Part 1",
           "The Hunger Games: Mockingjay - Part 2",
           "Divergent",
-          "Practical Magic",
-          "Insurgent"
+          "Insurgent",
+          "Practical Magic"
         ]
       }
     },
     "Prime Video": {
       "tv": {
-        "label": "Top 10 Prime Video Espanya · 23 des",
+        "label": "Top 10 Prime Video Espanya · 24 des",
         "titles": [
           "Vizinhos para Sempre",
+          "Maxton Hall - The World Between Us",
           "LOL: Last One Laughing Spain",
           "A perfect plan",
-          "Maxton Hall - The World Between Us",
           "A Team Called Spain: World Champions 2026",
           "The Lord of the Rings: The Rings of Power",
+          "Beast Games",
           "Love Is In The Air",
           "Blade Runner 2099",
-          "Beast Games",
           "Campus Drivers"
         ]
       },
       "movie": {
-        "label": "Top 10 Prime Video Espanya · 23 des",
+        "label": "Top 10 Prime Video Espanya · 24 des",
         "titles": [
           "The Fix",
-          "The Get Out",
           "Wrath of Man",
+          "The Get Out",
           "The Man with the Bag",
           "Dune: Part Two",
+          "Verity",
           "Scorpion",
-          "Dune",
           "Harry Potter and the Philosopher's Stone",
-          "Clashing Through the Snow",
-          "Black Box"
+          "Dune",
+          "Clashing Through the Snow"
         ]
       }
     },
     "Disney+": {
       "tv": {
-        "label": "Top 10 Disney+ Espanya · 22 des",
+        "label": "Top 10 Disney+ Espanya · 24 des",
         "titles": [
-          "Física o química: La nueva generación",
           "MasterChef Junior",
-          "Grey's Anatomy",
           "Only Murders in the Building",
-          "Caldas: El último barco",
+          "Física o química: La nueva generación",
+          "9-1-1",
+          "Grey's Anatomy",
           "Loki",
-          "VisionQuest",
-          "The Voice Spain",
+          "9-1-1: Nashville",
+          "Caldas: El último barco",
           "Percy Jackson and the Olympians",
-          "Tokyo Revengers"
+          "VisionQuest"
         ]
       },
       "movie": {
-        "label": "Top 10 Disney+ Espanya · 22 des",
+        "label": "Top 8 Disney+ Espanya · 24 des",
         "titles": [
           "Home Alone",
-          "Avengers: Endgame",
           "Home Alone 2: Lost in New York",
+          "Avengers: Endgame",
           "The Grinch",
           "Avengers: Infinity War",
-          "The Fantastic 4: First Steps",
-          "The Dog Stars",
-          "Thunderbolts*",
           "The Avengers",
-          "How the Grinch Stole Christmas"
+          "The Fantastic 4: First Steps",
+          "Thunderbolts*"
         ]
       }
     },
     "Apple TV+": {
       "tv": {
-        "label": "Top 10 Apple TV Espanya · 22 des",
+        "label": "Top 10 Apple TV Espanya · 24 des",
         "titles": [
           "Nocturne",
           "12 12 12",
-          "Ted Lasso",
-          "Slow Horses",
-          "Silo",
-          "Bad Monkey",
           "Stick",
+          "Bad Monkey",
+          "Ted Lasso",
+          "Silo",
           "Timberlake",
+          "Slow Horses",
           "Dark Matter",
           "Severance"
         ]
       },
       "movie": {
-        "label": "Top 10 Apple TV Espanya · 22 des",
+        "label": "Top 10 Apple TV Espanya · 24 des",
         "titles": [
           "Way of the Warrior Kid",
           "Mayday",
-          "Outcome",
           "F1",
-          "Tenzing",
+          "Outcome",
           "The Gorge",
-          "Wolfs",
+          "Snoopy Presents: 12 Days of Snoopy",
           "Matchbox the Movie",
           "Sunshine",
-          "Snoopy Presents: 12 Days of Snoopy"
+          "Tenzing",
+          "A Charlie Brown Christmas"
         ]
       }
     },
