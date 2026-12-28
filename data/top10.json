@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27",
-  "note": "Netflix, HBO Max, Prime Video, Disney+ i Apple TV+: top 10 d'Espanya del 25 des (FlixPatrol; Disney+ pel·lícules només fins al nº9 perquè la llista tenia un títol repetit). SkyShowtime: només el nº1 d'Espanya del 26 des. Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2026-12-28",
+  "note": "Prime Video: top 10 d'Espanya del 27 des (FlixPatrol). Netflix, HBO Max, Disney+ i Apple TV+: es mantenen les llistes del 25 des (no s'han pogut llegir dades més recents completes). SkyShowtime: només el nº1 d'Espanya del 26 des. Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
@@ -68,33 +68,33 @@
     },
     "Prime Video": {
       "tv": {
-        "label": "Top 10 Prime Video Espanya · 25 des",
+        "label": "Top 10 Prime Video Espanya · 27 des",
         "titles": [
+          "LOL: Last One Laughing Spain",
           "Vizinhos para Sempre",
           "Maxton Hall - The World Between Us",
-          "LOL: Last One Laughing Spain",
-          "Beast Games",
           "A Team Called Spain: World Champions 2026",
-          "A perfect plan",
           "The Lord of the Rings: The Rings of Power",
+          "Beast Games",
           "Love Is In The Air",
           "Blade Runner 2099",
-          "Nine to Six"
+          "A perfect plan",
+          "The Five"
         ]
       },
       "movie": {
-        "label": "Top 10 Prime Video Espanya · 25 des",
+        "label": "Top 10 Prime Video Espanya · 27 des",
         "titles": [
           "Verity",
           "The Fix",
           "The Man with the Bag",
           "The Get Out",
-          "Wrath of Man",
-          "Dune: Part Two",
           "Scorpion",
+          "ROSALÍA: The LUX TOUR - Live from Miami",
+          "Wrath of Man",
           "Harry Potter and the Philosopher's Stone",
-          "Black Box",
-          "Dune"
+          "Dune: Part Two",
+          "In the Grey"
         ]
       }
     },
