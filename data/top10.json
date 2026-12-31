@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30",
-  "note": "Nº1 d'Espanya del 29 des (FlixPatrol): pel·lícules de Netflix, sèries de Disney+ i Prime Video (sèries i pel·lícules). Es mantenen les llistes del 25 des de Netflix (sèries), Disney+ (pel·lícules), HBO Max i Apple TV+ (els nº1 recents de Netflix i Disney+ coincideixen). SkyShowtime: nº1 del 28 des. Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2026-12-31",
+  "note": "Nº1 d'Espanya del 30 des (FlixPatrol): pel·lícules de Netflix, HBO Max, Prime Video i SkyShowtime (sèries i pel·lícules). Es manté el top 10 de sèries de Netflix del 25 des (el nº1 del 30 des, Emily in Paris, coincideix), Disney+ (sèries 29 des, pel·lícules 25 des) i Apple TV+ (25 des). Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
@@ -19,7 +19,7 @@
         ]
       },
       "movie": {
-        "label": "Nº1 a Espanya · 29 des",
+        "label": "Nº1 a Espanya · 30 des",
         "titles": [
           "Kandahar"
         ]
@@ -27,45 +27,27 @@
     },
     "HBO Max": {
       "tv": {
-        "label": "Top 10 HBO Max Espanya · 25 des",
+        "label": "Nº1 a Espanya · 30 des",
         "titles": [
-          "The Gilded Age",
-          "South Park",
-          "Infamy",
-          "Strike",
-          "Silent Night",
-          "Harry Potter: Wizards of Baking",
-          "Georgie & Mandy's First Marriage",
-          "Dune: Prophecy",
-          "Gold Rush",
-          "Expediente Linares"
+          "Harry Potter"
         ]
       },
       "movie": {
-        "label": "Top 10 HBO Max Espanya · 25 des",
+        "label": "Nº1 a Espanya · 30 des",
         "titles": [
-          "Practical Magic 2",
-          "Dune: Part Two",
-          "The Hunger Games",
-          "Dune",
-          "The Hunger Games: Catching Fire",
-          "The Hunger Games: Mockingjay - Part 1",
-          "The Hunger Games: Mockingjay - Part 2",
-          "Divergent",
-          "Million Dollar Baby",
-          "The End of Oak Street"
+          "Harry Potter and the Philosopher's Stone"
         ]
       }
     },
     "Prime Video": {
       "tv": {
-        "label": "Nº1 a Espanya · 29 des",
+        "label": "Nº1 a Espanya · 30 des",
         "titles": [
           "Vizinhos para Sempre"
         ]
       },
       "movie": {
-        "label": "Nº1 a Espanya · 29 des",
+        "label": "Nº1 a Espanya · 30 des",
         "titles": [
           "In the Grey"
         ]
@@ -137,15 +119,15 @@
     },
     "SkyShowtime": {
       "tv": {
-        "label": "Nº1 a Espanya · 28 des",
+        "label": "Nº1 a Espanya · 30 des",
         "titles": [
-          "Tulsa King"
+          "Frisco King"
         ]
       },
       "movie": {
-        "label": "Nº1 a Espanya · 28 des",
+        "label": "Nº1 a Espanya · 30 des",
         "titles": [
-          "Michael"
+          "Scary Movie"
         ]
       }
     },
