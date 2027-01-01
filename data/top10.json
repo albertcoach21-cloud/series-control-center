@@ -1,25 +1,16 @@
 {
-  "updated": "2026-12-31",
-  "note": "Nº1 d'Espanya del 30 des (FlixPatrol): pel·lícules de Netflix, HBO Max, Prime Video i SkyShowtime (sèries i pel·lícules). Es manté el top 10 de sèries de Netflix del 25 des (el nº1 del 30 des, Emily in Paris, coincideix), Disney+ (sèries 29 des, pel·lícules 25 des) i Apple TV+ (25 des). Movistar+ i Filmin: sense dades fiables recents.",
+  "updated": "2027-01-01",
+  "note": "Dades de FlixPatrol: top 10 complet d'HBO Max Espanya del 31 des; nº1 d'Espanya del 31 des per a Netflix, Disney+ i Apple TV+. Prime Video i SkyShowtime: es manté el nº1 del 30 des. Movistar+ i Filmin: sense dades fiables recents.",
   "platforms": {
     "Netflix": {
       "tv": {
-        "label": "Top 10 Netflix Espanya · 25 des",
+        "label": "Nº1 a Espanya · 31 des",
         "titles": [
-          "Emily in Paris",
-          "Between Lands",
-          "Hide and See!",
-          "The Murder of JonBenét Ramsey",
-          "Beyond Society",
-          "The Cage",
-          "Lawmen: Bass Reeves",
-          "Matlock",
-          "Grifters",
-          "The Embassy"
+          "Emily in Paris"
         ]
       },
       "movie": {
-        "label": "Nº1 a Espanya · 30 des",
+        "label": "Nº1 a Espanya · 31 des",
         "titles": [
           "Kandahar"
         ]
@@ -27,15 +18,33 @@
     },
     "HBO Max": {
       "tv": {
-        "label": "Nº1 a Espanya · 30 des",
+        "label": "Top 10 HBO Max Espanya · 31 des",
         "titles": [
-          "Harry Potter"
+          "Harry Potter",
+          "South Park",
+          "Infamy",
+          "The Gilded Age",
+          "Strike",
+          "Making Magic",
+          "The Pitt",
+          "A Knight of the Seven Kingdoms",
+          "Silent Night",
+          "Dune: Prophecy"
         ]
       },
       "movie": {
-        "label": "Nº1 a Espanya · 30 des",
+        "label": "Top 10 HBO Max Espanya · 31 des",
         "titles": [
-          "Harry Potter and the Philosopher's Stone"
+          "Locked",
+          "Harry Potter and the Philosopher's Stone",
+          "Harry Potter and the Chamber of Secrets",
+          "Harry Potter and the Prisoner of Azkaban",
+          "Harry Potter and the Goblet of Fire",
+          "Practical Magic 2",
+          "Harry Potter and the Order of the Phoenix",
+          "Harry Potter and the Half-Blood Prince",
+          "Harry Potter and the Deathly Hallows: Part 1",
+          "The Hunger Games"
         ]
       }
     },
@@ -55,55 +64,29 @@
     },
     "Disney+": {
       "tv": {
-        "label": "Nº1 a Espanya · 29 des",
+        "label": "Nº1 a Espanya · 31 des",
         "titles": [
-          "Física o química: La nueva generación"
+          "Only Murders in the Building"
         ]
       },
       "movie": {
-        "label": "Top 9 Disney+ Espanya · 25 des",
+        "label": "Nº1 a Espanya · 31 des",
         "titles": [
-          "Home Alone",
-          "Home Alone 2: Lost in New York",
-          "The Grinch",
-          "Avengers: Endgame",
-          "Avengers: Infinity War",
-          "The Avengers",
-          "The Fantastic 4: First Steps",
-          "Avengers: Age of Ultron",
-          "Thunderbolts*"
+          "Home Alone"
         ]
       }
     },
     "Apple TV+": {
       "tv": {
-        "label": "Top 10 Apple TV Espanya · 25 des",
+        "label": "Nº1 a Espanya · 31 des",
         "titles": [
-          "Nocturne",
-          "12 12 12",
-          "Stick",
-          "Bad Monkey",
-          "Ted Lasso",
-          "Timberlake",
-          "Silo",
-          "Slow Horses",
-          "Severance",
-          "Dark Matter"
+          "Nocturne"
         ]
       },
       "movie": {
-        "label": "Top 10 Apple TV Espanya · 25 des",
+        "label": "Nº1 a Espanya · 31 des",
         "titles": [
-          "Way of the Warrior Kid",
-          "Mayday",
-          "Snoopy Presents: 12 Days of Snoopy",
-          "A Charlie Brown Christmas",
-          "F1",
-          "Spirited",
-          "The Gorge",
-          "Outcome",
-          "Tenzing",
-          "Matchbox the Movie"
+          "Way of the Warrior Kid"
         ]
       }
     },
